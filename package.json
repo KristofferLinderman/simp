@@ -1,0 +1,37 @@
+{
+  "name": "simp",
+  "version": "1.0.0",
+  "description": "SIMP — Skill Installer and Management Protocol",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "simp": "dist/simp.mjs"
+  },
+  "engines": {
+    "node": ">=18.20"
+  },
+  "scripts": {
+    "transpile": "rollup -c rollup.config.mjs",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dev": "tsx lib/cli.ts",
+    "link": "pnpm transpile && pnpm link --global"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.0.0",
+    "semver": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/semver": "^7.5.0",
+    "rollup": "^4.21.2",
+    "rollup-plugin-esbuild": "^6.1.0",
+    "tsx": "^4.7.1",
+    "typescript": "5.5.3",
+    "vitest": "^3.0.9"
+  }
+}
