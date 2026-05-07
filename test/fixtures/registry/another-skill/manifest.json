@@ -1,0 +1,8 @@
+{
+  "name": "another-skill",
+  "version": "2.0.0",
+  "author": "Another Author",
+  "category": "Refactoring",
+  "description": "Another skill for testing",
+  "entrypoint": "SKILL.md"
+}

@@ -9,7 +9,7 @@ describe('paths', () => {
     const regPath = getRegistryPath()
     expect(regPath).toContain('registry')
     expect(path.isAbsolute(regPath)).toBe(true)
-    expect(regPath).toContain('skill-installer-management-protocol')
+    expect(regPath).toContain('simp')
   })
 
   it('getConfigDir should be under ~/.config/skill-manager', () => {
